@@ -43,7 +43,7 @@ function Rig({ children }) {
     const aspect = size.width / size.height
     const dist = aspect < 1 ? 14 * Math.pow(1.05 / aspect, 0.8) : 14
     const offX = aspect > 1.2 ? Math.min(3.4, 2 * aspect + 0.1) : 0
-    const offY = aspect < 1 ? 1.5 : 0.2
+    const offY = aspect < 1 ? 1.5 : 0.6
     const t = reducedMotion ? 0 : state.clock.elapsedTime
     if (scene.fog) {
       scene.fog.near = dist
@@ -52,7 +52,7 @@ function Rig({ children }) {
 
     const g = group.current
     // On wide screens the system shares the hero with the stacked name, so it is smaller and sits right.
-    g.scale.setScalar(aspect > 1.2 ? 0.72 + 0.18 * a : 1)
+    g.scale.setScalar(aspect > 1.2 ? (aspect < 1.5 ? 0.6 : 0.72) + 0.18 * a : 1)
     g.rotation.y = t * 0.05 + s.x * 0.45 * (1 - a * 0.5)
     g.rotation.x = s.y * 0.22 * (1 - a)
     g.position.x = offX * (1 - 0.05 * a)

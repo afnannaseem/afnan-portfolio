@@ -1,17 +1,22 @@
 .hero {
-  min-height: 100svh; display: grid; grid-template-rows: 1fr auto;
-  padding: 110px var(--gutter) clamp(24px, 4vh, 44px); pointer-events: none;
+  min-height: 100svh; display: grid; pointer-events: none;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  grid-template-rows: 1fr auto auto;
+  grid-template-areas: "name . ." ". . ." "tag meta cue";
+  column-gap: clamp(28px, 4vw, 64px);
+  padding: 120px var(--gutter) clamp(28px, 5vh, 52px);
 }
-.hero .meta { align-self: start; display: grid; grid-template-columns: repeat(3, minmax(0, max-content)); gap: clamp(20px, 5vw, 80px); font-size: 15px; }
+.hero h1 { grid-area: name; align-self: center; }
+.hero .tag { grid-area: tag; align-self: end; margin: 0; font-size: clamp(20px, 2.1vw, 32px); line-height: 1.15; letter-spacing: -.02em; max-width: 22ch; }
+.hero .meta { grid-area: meta; align-self: end; display: grid; grid-template-columns: repeat(3, minmax(0, max-content)); gap: clamp(20px, 3vw, 48px); font-size: 15px; padding-bottom: 4px; }
 .hero .meta b { display: block; font-weight: 500; }
 .hero .meta span { color: var(--mute); }
+.hero .scroll-cue { grid-area: cue; align-self: end; }
 .hero h1 { font-size: clamp(64px, min(12.5vw, 23vh), 230px); letter-spacing: -.065em; line-height: .84; margin-left: -.04em; }
 .hero h1 .w { display: block; width: max-content; overflow: hidden; vertical-align: bottom; padding-bottom: .06em; }
 .hero h1 .w span { display: inline-block; transform: translateY(105%); animation: hero-up 1.3s var(--ease) forwards; }
 .hero h1 .w:nth-child(2) span { animation-delay: .12s; }
 @keyframes hero-up { to { transform: none; } }
-.hero .under { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 20px 40px; margin-top: clamp(18px, 2.5vw, 34px); }
-.hero .under p { margin: 0; font-size: clamp(20px, 2.3vw, 34px); line-height: 1.15; letter-spacing: -.02em; max-width: 22ch; }
 .scroll-cue { display: flex; align-items: center; gap: 12px; color: var(--mute); font-size: 14px; }
 .scroll-cue i { width: 1px; height: 46px; background: linear-gradient(var(--ink), transparent); animation: drip 2.2s ease-in-out infinite; }
 @keyframes drip {
@@ -20,8 +25,16 @@
   55% { transform: scaleY(1); transform-origin: bottom; }
   100% { transform: scaleY(0); transform-origin: bottom; }
 }
+@media (max-width: 1100px) {
+  .hero { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name ." ". ." "tag cue" "meta meta"; row-gap: 28px; }
+  .hero .meta { justify-self: start; }
+}
 @media (max-width: 700px) {
-  .hero .meta { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr auto auto auto; grid-template-areas: "meta" "." "name" "tag" "cue"; row-gap: 0; padding-top: 110px; }
+  .hero h1 { align-self: end; }
+  .hero .tag { margin-top: 20px; }
+  .hero .scroll-cue { margin-top: 20px; }
+  .hero .meta { align-self: start; grid-template-columns: repeat(2, minmax(0, 1fr)); padding-bottom: 0; }
   .hero .meta div:nth-child(3) { display: none; }
   .hero h1 { white-space: normal; font-size: clamp(64px, 22vw, 140px); }
 }
