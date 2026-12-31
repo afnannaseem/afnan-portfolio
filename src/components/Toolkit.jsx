@@ -6,7 +6,7 @@ export default function Toolkit() {
     <section id="kit" className="band solid kit">
       <div className="wrap">
         <h2 className="h2">
-          Technical enough for the <em>architecture review.</em> Organized enough to own the RAID log.
+          Technical enough for the <em>architecture review.</em> Organized enough to own the plan.
         </h2>
         <div className="kg">
           {toolkit.map((g) => (

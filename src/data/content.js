@@ -7,8 +7,8 @@ export const profile = {
   location: 'Islamabad, Pakistan',
   hours: 'Working in US Central hours',
   meta: [
-    { label: 'Now', value: 'Cloudelligent, cloud and AI delivery' },
-    { label: 'Before', value: 'Cowlar, a YC S17 startup' },
+    { label: 'Now', value: 'Cloudelligent, AWS Premier Tier Partner' },
+    { label: 'Before', value: 'Cowlar, a YC backed startup' },
     { label: 'Based', value: 'Islamabad, remote friendly' },
   ],
 }
@@ -22,7 +22,7 @@ export const contact = {
 
 export const about = {
   paragraphs: [
-    'I started as a software engineer and moved into delivery six months into Cowlar, a YC S17 startup. Since then I have run customer platforms and factory software, worked on site in Doha as a forward deployed engineer, and successfully delivered 10+ cloud and AI projects at Cloudelligent.',
+    'I started as a software engineer and moved into delivery six months into Cowlar, a YC backed startup. Since then I have run customer platforms and factory software, worked on site in Doha as a forward deployed engineer, and successfully delivered 10+ cloud and AI projects at Cloudelligent.',
   ],
   stats: [
     { value: '10+', label: 'cloud and AI projects delivered' },
@@ -47,21 +47,21 @@ export const marquee = [
 export const cases = [
   {
     num: '10', unit: '+', org: 'Cloudelligent', year: 'Now',
-    caption: 'concurrent cloud, AI, application and migration projects, valued at $1M+',
+    caption: 'cloud, AI, application and migration projects, valued at $1M+',
     glow: ['rgba(255,91,58,.4)', 'rgba(255,220,190,.2)'],
     title: 'A live portfolio of cloud and AI delivery',
     role: 'Project Coordinator, Cloudelligent',
     body: [
       'I bridge customers, solution architects and engineers from planning through UAT, launch and post-launch support, turning recurring customer issues into clear technical guidance.',
-      'Every project runs on RAID logs and status reporting in Jira and Confluence, so engineering, leadership and customers see the same progress and the same risks.',
+      'Every project runs on clear status reporting in Jira and Confluence, so engineering, leadership and customers see the same progress and the same risks.',
     ],
-    tags: ['Jira and Confluence', 'RAID logs', 'UAT to launch'],
+    tags: ['Jira and Confluence', 'Status reporting', 'UAT to launch'],
   },
   {
     num: '10', unit: 'x', org: 'Al Meera, Doha', year: '2025',
     caption: 'faster picker checkout, supporting QAR 50,000+ in daily aggregator transactions',
     glow: ['rgba(255,180,120,.45)', 'rgba(255,91,58,.3)'],
-    title: 'Fast Picker Checkout for a Qatari retail chain',
+    title: 'Fast Picker Checkout for the largest retailer in Qatar',
     role: 'Forward deployed engineer in Doha, then Program Manager, Cowlar (YC S17)',
     body: [
       'Cowlar deployed me to Doha as a forward deployed engineer. I worked on site with the store teams, watched pickers work the floor, and defined the success metrics before a line of code was written.',
