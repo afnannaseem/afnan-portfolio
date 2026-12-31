@@ -101,6 +101,6 @@ export const education = [
 export const toolkit = [
   { group: 'Delivery', items: ['Cross-functional delivery', 'Agile and Scrum', 'RAID and dependencies', 'Stakeholder communication', 'KPIs and outcomes', 'Technical documentation'] },
   { group: 'Technical', items: ['SaaS and REST APIs', 'Webhooks and integrations', 'Root cause analysis', 'SQL and Python', 'AWS', 'Node, Vue, MySQL'] },
-  { group: 'AI and automation', items: ['AWS AI Practitioner', 'LLMs and MCPs', 'Claude and Claude Code', 'Workflow automation', 'Inference on EKS'] },
-  { group: 'Tools', items: ['Jira', 'Confluence', 'Retool', 'Power BI', 'Excel planning'] },
+  { group: 'AI and automation', items: ['AWS AI Practitioner', 'LLMs and MCPs', 'Claude and Claude Code', 'Workflow automation'] },
+  { group: 'Tools', items: ['Jira', 'Confluence', 'GitHub', 'Retool', 'Power BI', 'Excel planning'] },
 ]

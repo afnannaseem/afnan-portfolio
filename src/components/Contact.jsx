@@ -61,7 +61,6 @@ export default function Contact() {
         <footer>
           <span>{profile.name}, Islamabad</span>
           {time && <span>Islamabad {time}</span>}
-          <span>Real-time 3D with React Three Fiber</span>
         </footer>
       </div>
     </section>
