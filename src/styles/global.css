@@ -1,0 +1,53 @@
+/* One night palette: off-black, bone, a single warm red. */
+:root {
+  --bg: #0c0c0b;
+  --panel: #151513;
+  --ink: #efebe4;
+  --mute: #8e8a82;
+  --line: #262522;
+  --acc: #ff5b3a;
+  --sans: 'Inter Tight Variable', system-ui, sans-serif;
+  --serif: 'Instrument Serif', Georgia, serif;
+  --gutter: max(4vw, 16px);
+  --ease: cubic-bezier(.2, .8, .2, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+html { scroll-padding-top: 80px; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+
+body {
+  margin: 0;
+  color-scheme: dark;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 17px/1.6 var(--sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 { margin: 0; font-weight: 500; line-height: 1.02; letter-spacing: -.035em; }
+em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: -.01em; }
+a { color: inherit; }
+::selection { background: var(--acc); color: var(--bg); }
+:focus-visible { outline: 2px solid var(--acc); outline-offset: 4px; }
+
+main { position: relative; z-index: 1; }
+.band { padding-block: clamp(72px, 11vw, 170px); padding-inline: var(--gutter); }
+.wrap { max-width: 1320px; margin-inline: auto; }
+.solid { background: var(--bg); position: relative; }
+.muted { color: var(--mute); }
+.h2 { font-size: clamp(44px, 6.6vw, 104px); letter-spacing: -.05em; line-height: .95; }
+
+.grain {
+  position: fixed; inset: -50%; z-index: 40; pointer-events: none; opacity: .07;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tags span { font-size: 13px; padding: 6px 12px; border-radius: 99px; border: 1px solid var(--line); color: var(--mute); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

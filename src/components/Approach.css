@@ -1,0 +1,12 @@
+.approach .grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: clamp(32px, 6vw, 120px); align-items: start; }
+.approach .side { position: sticky; top: 120px; }
+.approach .side p { color: var(--mute); max-width: 34ch; margin: 24px 0 0; }
+.hab { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px clamp(20px, 3vw, 44px); padding: clamp(26px, 3vw, 40px) 0; border-top: 1px solid var(--line); }
+.hab:last-child { border-bottom: 1px solid var(--line); }
+.hab canvas { grid-row: span 2; width: 84px; height: 84px; }
+.hab h3 { font-size: clamp(24px, 2.4vw, 34px); letter-spacing: -.03em; }
+.hab p { margin: 0; color: var(--mute); max-width: 48ch; }
+@media (max-width: 860px) {
+  .approach .grid { grid-template-columns: minmax(0, 1fr); }
+  .approach .side { position: static; }
+}

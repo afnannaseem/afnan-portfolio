@@ -1,0 +1,6 @@
+.mq { overflow: hidden; border-block: 1px solid var(--line); padding: 26px 0; background: var(--bg); position: relative; z-index: 1; }
+.mq > div { display: flex; gap: 56px; width: max-content; animation: mq 38s linear infinite; font-size: clamp(28px, 3.6vw, 52px); letter-spacing: -.03em; white-space: nowrap; }
+.mq span { display: flex; align-items: center; gap: 56px; }
+.mq span::after { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--acc); }
+.mq em { color: var(--mute); }
+@keyframes mq { to { transform: translateX(-50%); } }

@@ -1,0 +1,36 @@
+.work { position: relative; background: var(--bg); }
+.work .intro {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 20px 60px;
+  padding: clamp(72px, 10vw, 150px) var(--gutter) clamp(36px, 4vw, 60px); max-width: 1320px; margin-inline: auto;
+}
+.work .intro p { max-width: 38ch; margin: 0; color: var(--mute); }
+.hs { position: relative; }
+.hs .pin { position: sticky; top: 0; height: 100svh; overflow: hidden; display: flex; align-items: center; }
+.track { display: flex; gap: clamp(20px, 2.4vw, 36px); padding-inline: var(--gutter); will-change: transform; }
+.cs {
+  flex: none; width: min(82vw, 1080px); height: min(74svh, 640px); border-radius: 28px; background: var(--panel);
+  border: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); overflow: hidden; position: relative;
+}
+.cs .vis {
+  position: relative; overflow: hidden; display: grid; align-content: space-between; padding: clamp(22px, 2.6vw, 36px);
+  background: radial-gradient(120% 90% at 20% 110%, var(--g1), transparent 60%), radial-gradient(90% 80% at 100% 0%, var(--g2), transparent 55%), #121210;
+}
+.cs .vis .top { display: flex; justify-content: space-between; font-size: 14px; color: rgba(239, 235, 228, .75); }
+.cs .num { font-size: clamp(84px, 11vw, 190px); letter-spacing: -.07em; line-height: .85; font-weight: 500; }
+.cs .num em { font-size: .55em; letter-spacing: -.02em; margin-left: .04em; }
+.cs .cap { font-size: 16px; max-width: 26ch; color: rgba(239, 235, 228, .82); margin-top: 14px; }
+.cs .txt { padding: clamp(22px, 2.6vw, 40px); display: grid; align-content: space-between; gap: 20px; border-left: 1px solid var(--line); }
+.cs h3 { font-size: clamp(26px, 2.4vw, 38px); letter-spacing: -.03em; line-height: 1.05; }
+.cs .role { font-size: 14px; color: var(--mute); margin-top: 10px; }
+.cs p { margin: 0 0 12px; color: #c9c5bd; font-size: 16px; line-height: 1.55; }
+.cs .ix { position: absolute; right: 22px; bottom: 18px; font-family: var(--serif); font-style: italic; font-size: 22px; color: var(--mute); }
+.hs .bar { position: absolute; left: var(--gutter); right: var(--gutter); bottom: 28px; height: 1px; background: var(--line); }
+.hs .bar i { display: block; height: 100%; background: var(--ink); transform-origin: left; transform: scaleX(0); }
+@media (max-width: 900px) {
+  .hs .pin { position: static; height: auto; display: block; }
+  .track { display: grid; padding-bottom: 20px; }
+  .cs { width: auto; height: auto; grid-template-columns: minmax(0, 1fr); }
+  .cs .vis { min-height: 320px; }
+  .cs .txt { border-left: 0; border-top: 1px solid var(--line); padding-bottom: 52px; }
+  .hs .bar { display: none; }
+}

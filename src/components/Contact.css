@@ -1,0 +1,21 @@
+.contact { position: relative; overflow: hidden; background: var(--bg); border-top: 1px solid var(--line); }
+.contact .inner { position: relative; }
+.contact .big { font-size: clamp(56px, 11.5vw, 200px); letter-spacing: -.065em; line-height: .86; font-weight: 500; margin-top: 20px; }
+.contact .row2 { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 28px 60px; margin-top: clamp(36px, 5vw, 64px); }
+.contact .row2 p { max-width: 42ch; margin: 0; color: var(--mute); font-size: 18px; }
+.links { display: flex; flex-wrap: wrap; gap: 12px; }
+.links a {
+  display: inline-flex; align-items: center; min-height: 56px; padding: 0 28px; border-radius: 30px;
+  background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none; transition: background .3s, color .3s;
+}
+.links a:hover { background: var(--acc); color: var(--bg); }
+.links a.alt { background: transparent; color: var(--ink); border: 1px solid rgba(239, 235, 228, .25); }
+.links a.alt:hover { background: var(--ink); color: var(--bg); }
+.glow {
+  position: absolute; left: 50%; bottom: -40vw; width: 90vw; height: 60vw; margin-left: -45vw; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(255, 91, 58, .28), transparent); pointer-events: none;
+}
+.contact footer {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+  margin-top: clamp(80px, 10vw, 150px); padding-top: 22px; border-top: 1px solid var(--line); font-size: 14px; color: var(--mute);
+}
