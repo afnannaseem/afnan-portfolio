@@ -23,8 +23,8 @@ export default function Path() {
     <section id="path" ref={ref} className={`band solid path${shown ? ' in' : ''}`}>
       <div className="wrap">
         <div className="hd">
-          <h2 className="h2">Engineer to <em>program lead</em></h2>
-          <p>I started by writing the code. Six months into Cowlar I was promoted to run the programs that code shipped in.</p>
+          <h2 className="h2">Engineer to <em>project lead</em></h2>
+          <p>I started by writing the code. Six months into Cowlar I was promoted to run the projects that code shipped in.</p>
         </div>
         {timeline.roles.map((r) => (
           <div key={r.role} className="row">

@@ -31,7 +31,7 @@ export default function Contact() {
     <section id="contact" className="band contact">
       <div className="glow" />
       <div className="wrap inner">
-        <span className="muted">Open to TPM, program and technical product roles</span>
+        <span className="muted">Open to technical project manager and technical product roles</span>
         <div className="big">
           Let&apos;s make your<br /><em>next launch</em> boring.
         </div>

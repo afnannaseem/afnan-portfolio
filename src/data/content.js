@@ -2,7 +2,7 @@
 
 export const profile = {
   name: 'Afnan Naseem',
-  role: 'Technical program manager',
+  role: 'Technical project manager',
   tagline: 'many teams move as one.',
   location: 'Islamabad, Pakistan',
   hours: 'Working in US Central hours',
@@ -20,32 +20,32 @@ export const contact = {
   email: '',
 }
 
-export const marquee = ['Yembo', 'Al Meera', 'ViaPhoton', 'Talabat', 'Snoonu', 'Rafeeq', 'Komatsu', 'AWS']
+export const marquee = ['Cloudelligent', 'Al Meera', 'ViaPhoton', 'Talabat', 'Snoonu', 'Rafeeq', 'Komatsu', 'AWS']
 
 export const cases = [
   {
-    num: '1,000', unit: 'h', org: 'Yembo', year: '2026',
-    caption: 'of AI inference platform on AWS EKS, delivered against a two month deadline',
-    glow: ['rgba(255,91,58,.55)', 'rgba(120,140,255,.25)'],
-    title: 'AI inference platform for a computer vision company',
+    num: '10', unit: '+', org: 'Cloudelligent', year: 'Now',
+    caption: 'concurrent cloud, AI, application and migration projects, valued at $1M+',
+    glow: ['rgba(255,91,58,.4)', 'rgba(255,220,190,.2)'],
+    title: 'A live portfolio of cloud and AI delivery',
     role: 'Project Coordinator, Cloudelligent',
     body: [
-      'Yembo needed a production inference platform on AWS EKS in two months. Roughly a thousand hours of work did not fit that window as one release.',
-      'I turned it into phased delivery, sequencing the highest value capabilities into the first release so the customer had something real early.',
+      'I bridge customers, solution architects and engineers from planning through UAT, launch and post-launch support, turning recurring customer issues into clear technical guidance.',
+      'Every project runs on RAID logs and status reporting in Jira and Confluence, so engineering, leadership and customers see the same progress and the same risks.',
     ],
-    tags: ['AWS EKS', 'Phased delivery', 'GenAI'],
+    tags: ['Jira and Confluence', 'RAID logs', 'UAT to launch'],
   },
   {
-    num: '10', unit: 'x', org: 'Al Meera, Qatar', year: '2025',
+    num: '10', unit: 'x', org: 'Al Meera, Doha', year: '2025',
     caption: 'faster picker checkout, supporting QAR 50,000+ in daily aggregator transactions',
     glow: ['rgba(255,180,120,.45)', 'rgba(255,91,58,.3)'],
     title: 'Fast Picker Checkout for a Qatari retail chain',
-    role: 'Program Manager, Cowlar (YC S17)',
+    role: 'Forward deployed engineer in Doha, then Program Manager, Cowlar (YC S17)',
     body: [
-      'I ran discovery on site in Doha, watching pickers work the floor, and defined the success metrics before a line of code was written.',
+      'Cowlar deployed me to Doha as a forward deployed engineer. I worked on site with the store teams, watched pickers work the floor, and defined the success metrics before a line of code was written.',
       'Delivery meant one plan across the client, store operations, our engineers and three delivery partners, Talabat, Snoonu and Rafeeq.',
     ],
-    tags: ['On-site discovery', '3 delivery partners', 'APIs and webhooks'],
+    tags: ['Forward deployed in Doha', '3 delivery partners', 'APIs and webhooks'],
   },
   {
     num: '40', unit: 'x', org: 'ViaPhoton, US', year: '2025',
@@ -58,18 +58,6 @@ export const cases = [
       'For FOS Dashboard 2.0 I defined the KPIs and alerting that let the client catch production issues early.',
     ],
     tags: ['Team of 5', 'Manufacturing', 'KPIs and alerting'],
-  },
-  {
-    num: '10', unit: '+', org: 'Cloudelligent', year: 'Now',
-    caption: 'concurrent cloud, AI, application and migration projects, valued at $1M+',
-    glow: ['rgba(255,91,58,.4)', 'rgba(255,220,190,.2)'],
-    title: 'A live portfolio of cloud and AI delivery',
-    role: 'Project Coordinator, Cloudelligent',
-    body: [
-      'I bridge customers, solution architects and engineers from planning through UAT, launch and post-launch support.',
-      'I wrote a Python automation that turns a Jira backlog into a structured Excel project plan. Plan creation went from hours to minutes.',
-    ],
-    tags: ['Jira and Confluence', 'RAID logs', 'Python'],
   },
   {
     num: '5,000', unit: '+', org: 'Komatsu Pakistan Soft', year: '2024',
@@ -86,8 +74,8 @@ export const cases = [
 ]
 
 export const habits = [
-  { title: 'Phase it, ship the core first', text: 'When the scope will not fit the date, I split it so the parts the customer values most land first. Yembo is the proof.' },
-  { title: 'Go and see the work', text: 'Requirements read differently on a store floor in Doha than in a ticket. I get close to the people who will use the thing.' },
+  { title: 'Phase it, ship the core first', text: 'When the scope will not fit the date, I split it so the parts the customer values most land first, and everyone knows what ships when.' },
+  { title: 'Go and see the work', text: 'I was deployed to Doha as a forward deployed engineer, and requirements read very differently on a store floor than in a ticket. I get close to the people who will use the thing.' },
   { title: 'Make risk visible early', text: 'RAID logs, dependency maps and KPI alerting, so nobody hears about a problem for the first time in a status meeting.' },
   { title: 'Automate the paperwork', text: 'If a plan or report takes hours every week, I script it. That time goes back to the team and the customer.' },
 ]
@@ -105,13 +93,13 @@ export const timeline = {
 }
 
 export const education = [
-  { title: 'BS Software Engineering', text: 'FAST NUCES Islamabad, 2021 to 2025. Database systems, algorithms, applied AI, cloud computing.' },
-  { title: 'Certifications', text: 'AWS Certified AI Practitioner, Machine Learning A to Z, Microsoft Power BI.' },
+  { title: 'BS Software Engineering', text: 'FAST NUCES Islamabad, 2021 to 2025. Database systems, algorithms, applied AI, cloud computing, web engineering.' },
+  { title: 'Certifications', text: 'AWS Certified AI Practitioner, Claude Associate Foundations, Machine Learning A to Z, Microsoft Power BI.' },
   { title: 'Languages', text: 'English, Urdu and Hindko.' },
 ]
 
 export const toolkit = [
-  { group: 'Program', items: ['Cross-functional delivery', 'Agile and Scrum', 'RAID and dependencies', 'Stakeholder communication', 'KPIs and outcomes', 'Technical documentation'] },
+  { group: 'Delivery', items: ['Cross-functional delivery', 'Agile and Scrum', 'RAID and dependencies', 'Stakeholder communication', 'KPIs and outcomes', 'Technical documentation'] },
   { group: 'Technical', items: ['SaaS and REST APIs', 'Webhooks and integrations', 'Root cause analysis', 'SQL and Python', 'AWS', 'Node, Vue, MySQL'] },
   { group: 'AI and automation', items: ['AWS AI Practitioner', 'LLMs and MCPs', 'Claude and Claude Code', 'Workflow automation', 'Inference on EKS'] },
   { group: 'Tools', items: ['Jira', 'Confluence', 'Retool', 'Power BI', 'Excel planning'] },

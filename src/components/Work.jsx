@@ -41,7 +41,7 @@ export default function Work() {
   return (
     <section id="work" className="work">
       <div className="intro">
-        <h2 className="h2"><em>Selected</em> programs</h2>
+        <h2 className="h2"><em>Selected</em> projects</h2>
         <p>
           Customer platforms, AI infrastructure and factory software. Different industries, same job: a clear plan,
           honest status and launches that stick.

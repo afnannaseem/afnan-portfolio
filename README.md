@@ -1,6 +1,6 @@
 # Afnan Naseem, portfolio
 
-Personal portfolio of Afnan Naseem, technical program manager. It opens on a real-time 3D scene: a liquid chrome core with chrome orbit rings that settle into one plane as you scroll. After that come a sideways-scrolling case study gallery, a career timeline, a toolkit and a contact section.
+Personal portfolio of Afnan Naseem, technical project manager. It opens on a real-time 3D scene: a liquid chrome core with chrome orbit rings that settle into one plane as you scroll. After that come a sideways-scrolling case study gallery, a career timeline, a toolkit and a contact section.
 
 ## Stack
 

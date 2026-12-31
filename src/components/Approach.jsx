@@ -80,7 +80,7 @@ export default function Approach() {
     <section id="approach" className="band solid approach">
       <div className="wrap grid">
         <div className="side">
-          <h2 className="h2">How I run <em>a program</em></h2>
+          <h2 className="h2">How I run <em>a project</em></h2>
           <p>Four habits that came out of real deadlines, real customers and a few hard lessons.</p>
         </div>
         <div>
