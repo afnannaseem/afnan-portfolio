@@ -5,6 +5,7 @@ import './Header.css'
 
 const LINKS = [
   { href: '#top', label: 'Start', note: 'the orbit' },
+  { href: '#about', label: 'About', note: 'who I am' },
   { href: '#work', label: <><em>Selected</em> work</>, note: 'four projects' },
   { href: '#approach', label: 'Approach', note: 'how I run delivery' },
   { href: '#path', label: 'Path', note: '2024 to now' },

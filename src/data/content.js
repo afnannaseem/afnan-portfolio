@@ -20,6 +20,19 @@ export const contact = {
   email: '',
 }
 
+export const about = {
+  paragraphs: [
+    'I started as a software engineer and moved into delivery six months into Cowlar, a YC S17 startup. Since then I have run customer platforms and factory software, worked on site in Doha as a forward deployed engineer, and now coordinate 10+ cloud and AI projects at Cloudelligent.',
+    'Having written the code myself, I can sit in the architecture review and still own the plan, the risks and the customer conversation. That mix is what I bring to every project.',
+  ],
+  stats: [
+    { value: '10+', label: 'live cloud and AI projects' },
+    { value: '$1M+', label: 'portfolio value' },
+    { value: '5', label: 'engineers led' },
+    { value: '3', label: 'countries delivered for' },
+  ],
+}
+
 export const marquee = ['Cloudelligent', 'Al Meera', 'ViaPhoton', 'Talabat', 'Snoonu', 'Rafeeq', 'Komatsu', 'AWS']
 
 export const cases = [

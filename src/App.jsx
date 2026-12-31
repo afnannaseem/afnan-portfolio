@@ -4,6 +4,7 @@ import Cursor from './components/Cursor'
 import Hero from './components/Hero'
 import Align from './components/Align'
 import Marquee from './components/Marquee'
+import About from './components/About'
 import Work from './components/Work'
 import Approach from './components/Approach'
 import Path from './components/Path'
@@ -28,6 +29,7 @@ export default function App() {
         <Hero />
         <Align />
         <Marquee />
+        <About />
         <Work />
         <Approach />
         <Path />
