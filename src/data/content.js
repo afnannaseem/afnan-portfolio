@@ -15,9 +15,9 @@ export const profile = {
 
 // Leave a value empty to hide its button.
 export const contact = {
-  linkedin: '',
+  linkedin: 'https://www.linkedin.com/in/afnan-naseem/',
   github: 'https://github.com/afnannaseem',
-  email: '',
+  email: 'afnannaseem837@gmail.com',
 }
 
 export const about = {

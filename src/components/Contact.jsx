@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react'
 import { contact, profile } from '../data/content'
-import { scrollToHash } from '../lib/store'
 import './Contact.css'
 
 function useIslamabadTime() {
@@ -21,10 +20,22 @@ function useIslamabadTime() {
 
 export default function Contact() {
   const time = useIslamabadTime()
+  const [copied, setCopied] = useState(false)
+
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(contact.email)
+      setCopied(true)
+      setTimeout(() => setCopied(false), 1800)
+    } catch {
+      setCopied(false)
+    }
+  }
+
   const links = [
-    contact.linkedin && { href: contact.linkedin, label: 'LinkedIn' },
-    contact.github && { href: contact.github, label: 'GitHub', alt: true },
-    contact.email && { href: `mailto:${contact.email}`, label: contact.email, alt: true },
+    contact.email && { href: `mailto:${contact.email}`, label: 'Email me' },
+    contact.linkedin && { href: contact.linkedin, label: 'LinkedIn', alt: true, ext: true },
+    contact.github && { href: contact.github, label: 'GitHub', alt: true, ext: true },
   ].filter(Boolean)
 
   return (
@@ -40,22 +51,25 @@ export default function Contact() {
             The good kind of boring: on time, no surprises, everyone knew the plan. Remote from Pakistan or relocation,
             already comfortable in US Central hours.
           </p>
-          <div className="links">
-            {links.map((l) => (
-              <a key={l.label} href={l.href} className={l.alt ? 'alt' : ''} target="_blank" rel="noreferrer">
-                {l.label}
-              </a>
-            ))}
-            <a
-              href="#work"
-              className={links.length ? 'alt' : ''}
-              onClick={(e) => {
-                e.preventDefault()
-                scrollToHash('#work')
-              }}
-            >
-              See the work
-            </a>
+          <div className="reach">
+            <div className="links">
+              {links.map((l) => (
+                <a
+                  key={l.label}
+                  href={l.href}
+                  className={l.alt ? 'alt' : ''}
+                  {...(l.ext ? { target: '_blank', rel: 'noreferrer' } : {})}
+                >
+                  {l.label}
+                </a>
+              ))}
+            </div>
+            {contact.email && (
+              <div className="mail">
+                <span>{contact.email}</span>
+                <button type="button" onClick={copy} aria-live="polite">{copied ? 'Copied' : 'Copy'}</button>
+              </div>
+            )}
           </div>
         </div>
         <footer>
