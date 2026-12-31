@@ -31,7 +31,18 @@ export const about = {
   ],
 }
 
-export const marquee = ['Cloudelligent', 'Al Meera', 'ViaPhoton', 'Talabat', 'Snoonu', 'Rafeeq', 'Komatsu', 'AWS']
+// Logos are single-colour PNGs in src/assets/logos. An entry without a logo shows as text.
+// h is the display height in px, tuned so each mark looks the same optical size.
+export const marquee = [
+  { name: 'Cloudelligent', logo: 'cloudelligent', h: 30 },
+  { name: 'Al Meera', logo: 'almeera', h: 62 },
+  { name: 'ViaPhoton', logo: 'viaphoton', h: 30 },
+  { name: 'Talabat', logo: 'talabat', h: 32 },
+  { name: 'Snoonu', logo: 'snoonu', h: 30 },
+  { name: 'Rafeeq', logo: 'rafeeq', h: 44 },
+  { name: 'Komatsu', logo: 'komatsu', h: 26 },
+  { name: 'AWS', logo: 'aws', h: 44 },
+]
 
 export const cases = [
   {
